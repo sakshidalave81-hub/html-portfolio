@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakshi Arun Dalve | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.6; background: #f9fafb; }
+    header { background: #ea580c; color: #fff; padding: 28px 20px 16px; text-align: center; }
+    header img { width: 110px; height: 110px; border-radius: 50%; border: 4px solid #fff; }
+    header h1 { margin-top: 10px; font-size: 1.8rem; }
+    header p { opacity: .95; }
+    nav { background: #1f2937; text-align: center; padding: 10px; position: sticky; top: 0; }
+    nav a { color: #fff; text-decoration: none; margin: 0 12px; font-weight: bold; }
+    nav a:hover { color: #fbbf24; }
+    main { max-width: 900px; margin: 0 auto; padding: 20px; }
+    section { background: #fff; border-radius: 12px; padding: 22px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    h2 { color: #ea580c; margin-bottom: 10px; }
+    ul.skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    ul.skills li { background: #ffedd5; color: #9a3412; padding: 6px 14px; border-radius: 20px; font-weight: bold; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    article.card { border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden; }
+    article.card img { width: 100%; display: block; }
+    article.card div { padding: 14px; }
+    article.card h3 { margin-bottom: 6px; }
+    form label { display: block; font-weight: bold; margin-top: 12px; }
+    form input, form textarea { width: 100%; padding: 10px; margin-top: 4px; border: 1px solid #d1d5db; border-radius: 8px; font: inherit; }
+    form button { margin-top: 14px; background: #ea580c; color: #fff; border: 0; padding: 10px 22px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    footer { background: #1f2937; color: #d1d5db; text-align: center; padding: 16px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="images/profile.svg" alt="Profile picture of Sakshi Arun Dalve">
+    <h1>Sakshi Arun Dalve</h1>
+    <p>BCA Student | Aspiring Full-Stack Web Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a third-year BCA student at Hirachand Nemchand College, Solapur.
+        I enjoy building web applications and I am looking for a fresher or
+        intern role as a <strong>full-stack web developer</strong>, where I can
+        learn from a team and contribute to real projects.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>PHP</li>
+        <li>MySQL</li>
+        <li>Java (Spring Boot)</li>
+        <li>C#</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/project1.svg" alt="Illustration of the CraftKit Co. online store">
+          <div>
+            <h3>CraftKit Co.</h3>
+            <p>A PHP and MySQL e-commerce website for craft kits and handmade products. (BCA final-year project)</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project2.svg" alt="Illustration of an expense tracker dashboard">
+          <div>
+            <h3>Expense Tracker API</h3>
+            <p>A Spring Boot REST API mini project for recording and managing daily expenses.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project3.svg" alt="Illustration of a console window running C# programs">
+          <div>
+            <h3>C# Practice Programs</h3>
+            <p>Console programs covering control flow, loops, arrays and matrices.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sakshi Arun Dalve.</p>
+  </footer>
+
+</body>
+</html>
